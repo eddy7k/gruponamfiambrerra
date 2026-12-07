@@ -1,0 +1,13 @@
+{
+  "name": "fiambrera",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Comida fresca para empresas del Parque Tecnológico de Andalucía (Málaga). Proyecto local.",
+  "main": "server.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch server.js",
+    "reset": "node --disable-warning=ExperimentalWarning src/reset.js"
+  }
+}
